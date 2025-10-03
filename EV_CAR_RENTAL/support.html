@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support | RENTAL</title>
+    <meta name="description" content="Get support for RENTAL services. Contact our customer service team or find answers to frequently asked questions.">
+    
+    <!-- Remix Icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="nav__header">
+                <div class="nav__logo">
+                    <a href="index.html">RENTAL</a>
+                </div>
+                <button class="nav__menu__btn" id="menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                    <i class="ri-menu-line"></i>
+                </button>
+            </div>
+            <ul class="nav__links" id="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#rent">Rent</a></li>
+                <li><a href="index.html#ride">Ride</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <!-- Resources Dropdown Menu -->
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Resources <i class="ri-arrow-down-s-line"></i></a>
+                    <div class="dropdown-content">
+                        <a href="installation-manual.html">Installation Manual</a>
+                        <a href="release-note.html">Release Note</a>
+                        <a href="community-help.html">Community Help</a>
+                        <a href="security.html">Security</a> <!-- Added Security Link -->
+                    </div>
+                </li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="career.html">Careers</a></li>
+                <li><a href="support.html">Support</a></li> <!-- Current Page -->
+            </ul>
+            <div class="nav__btn">
+                <a href="index.html#rent" class="btn">Get Started</a>
+            </div>
+        </nav>
+        <div class="header__container">
+            <h1>Support</h1>
+            <p>We're here to help you with any questions or issues you may have.</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- Contact Form Section -->
+        <section class="section__container contact__container">
+            <h2 class="section__header">Contact Us</h2>
+            <form id="contact-form" class="contact__form" novalidate>
+                <div class="form__group">
+                    <label for="name">Full Name<span aria-hidden="true">*</span></label>
+                    <input type="text" id="name" name="name" required aria-required="true">
+                    <span class="error-message" id="error-name"></span>
+                </div>
+                <div class="form__group">
+                    <label for="email">Email Address<span aria-hidden="true">*</span></label>
+                    <input type="email" id="email" name="email" required aria-required="true">
+                    <span class="error-message" id="error-email"></span>
+                </div>
+                <div class="form__group">
+                    <label for="subject">Subject<span aria-hidden="true">*</span></label>
+                    <select id="subject" name="subject" required aria-required="true">
+                        <option value="">--Select Subject--</option>
+                        <option value="rental-process">Rental Process</option>
+                        <option value="payment-options">Payment Options</option>
+                        <option value="technical-issue">Technical Issue</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <span class="error-message" id="error-subject"></span>
+                </div>
+                <div class="form__group">
+                    <label for="message">Message<span aria-hidden="true">*</span></label>
+                    <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                    <span class="error-message" id="error-message"></span>
+                </div>
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+        </section>
+
+        <!-- Support FAQ Section -->
+        <section class="section__container support__faq">
+            <h2 class="section__header">Support FAQs</h2>
+            <div class="faq__container">
+                <div class="faq__item" id="faq1">
+                    <h3 class="faq__question" tabindex="0" aria-expanded="false" aria-controls="answer1">How can I reset my password?</h3>
+                    <div class="faq__answer" id="answer1" hidden>
+                        <p>You can reset your password by clicking on the "Forgot Password" link on the login page and following the instructions sent to your email.</p>
+                    </div>
+                </div>
+                <div class="faq__item" id="faq2">
+                    <h3 class="faq__question" tabindex="0" aria-expanded="false" aria-controls="answer2">What should I do if I encounter an error during booking?</h3>
+                    <div class="faq__answer" id="answer2" hidden>
+                        <p>If you encounter an error during booking, please try refreshing the page or clearing your browser cache. If the issue persists, contact our support team through the form above.</p>
+                    </div>
+                </div>
+                <div class="faq__item" id="faq3">
+                    <h3 class="faq__question" tabindex="0" aria-expanded="false" aria-controls="answer3">Can I modify or cancel my reservation?</h3>
+                    <div class="faq__answer" id="answer3" hidden>
+                        <p>Yes, you can modify or cancel your reservation by logging into your account and accessing your booking details. Please note that cancellation fees may apply depending on the timing of your request.</p>
+                    </div>
+                </div>
+                <div class="faq__item" id="faq4">
+                    <h3 class="faq__question" tabindex="0" aria-expanded="false" aria-controls="answer4">How do I contact customer support?</h3>
+                    <div class="faq__answer" id="answer4" hidden>
+                        <p>You can contact our customer support team by filling out the contact form above, emailing us at support@rental.com, or calling our support hotline at (123) 456-7890.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="section__container footer__container">
+            <div class="footer__col">
+                <h4>Resources</h4>
+                <ul class="footer__links">
+                    <li><a href="installation-manual.html">Installation Manual</a></li>
+                    <li><a href="release-note.html">Release Note</a></li>
+                    <li><a href="community-help.html">Community Help</a></li>
+                    <li><a href="security.html">Security</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Company</h4>
+                <ul class="footer__links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="career.html">Careers</a></li>
+                    <li><a href="press.html">Press</a></li>
+                    <li><a href="support.html">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Product</h4>
+                <ul class="footer__links">
+                    <li><a href="demo.html">Demo</a></li>
+                    <li><a href="security.html">Security</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="features.html">Features</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Follow Us</h4>
+                <ul class="footer__socials">
+                    <li>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="ri-twitter-fill"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bar">
+            &copy; 2024 RENTAL. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- ScrollReveal JS -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="main.js"></script>
+</body>
+
+</html>

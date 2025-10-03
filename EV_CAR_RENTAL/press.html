@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Press | RENTAL</title>
+    <meta name="description" content="Stay updated with RENTAL's latest press releases, media coverage, and access our media kit for more information." />
+    <meta name="keywords" content="RENTAL press, car rental press releases, media coverage, rental company news, media kit rental" />
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="nav__header">
+                <div class="nav__logo">
+                    <a href="index.html">RENTAL</a>
+                </div>
+                <button class="nav__menu__btn" id="menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                    <i class="ri-menu-line"></i>
+                </button>
+            </div>
+            <ul class="nav__links" id="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#rent">Rent</a></li>
+                <li><a href="index.html#ride">Ride</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="press.html" class="active">Press</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Resources <i class="ri-arrow-down-s-line"></i></a>
+                    <div class="dropdown-content">
+                        <a href="installation-manual.html">Installation Manual</a>
+                        <a href="release-note.html">Release Note</a>
+                        <a href="community-help.html">Community Help</a>
+                    </div>
+                </li>
+            </ul>
+            <div class="nav__btn">
+                <a href="index.html#rent" class="btn">Get Started</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section__container press__container" id="press">
+            <h2 class="section__header">Press</h2>
+
+            <!-- Press Releases Section -->
+            <div class="press__releases">
+                <h3>Latest Press Releases</h3>
+                <div class="press__release__grid">
+                    <!-- Press Release 1 -->
+                    <div class="press__release__card">
+                        <h4>RENTAL Launches New Electric Vehicle Fleet</h4>
+                        <p>January 15, 2024</p>
+                        <p>RENTAL is excited to announce the addition of our new electric vehicle fleet, offering eco-friendly options for our customers.</p>
+                        <a href="press-release-ev-fleet.html" class="btn">Read More <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                    <!-- Press Release 2 -->
+                    <div class="press__release__card">
+                        <h4>RENTAL Expands to New Locations Nationwide</h4>
+                        <p>February 10, 2024</p>
+                        <p>We are thrilled to expand our services to several new locations across the country, providing more convenience to our users.</p>
+                        <a href="press-release-expansion.html" class="btn">Read More <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                    <!-- Add more press releases as needed -->
+                </div>
+            </div>
+
+            <!-- Media Coverage Section -->
+            <div class="media__coverage">
+                <h3>Media Coverage</h3>
+                <div class="media__grid">
+                    <!-- Media Outlet 1 -->
+                    <div class="media__card">
+                        <img src="media-outlet-1.png" alt="Media Outlet 1 Logo" loading="lazy" />
+                        <p>Featured in TechCrunch</p>
+                    </div>
+                    <!-- Media Outlet 2 -->
+                    <div class="media__card">
+                        <img src="media-outlet-2.png" alt="Media Outlet 2 Logo" loading="lazy" />
+                        <p>Interviewed by Forbes</p>
+                    </div>
+                    <!-- Add more media outlets as needed -->
+                </div>
+            </div>
+
+            <!-- Media Kit Section -->
+            <div class="media__kit">
+                <h3>Download Our Media Kit</h3>
+                <p>Access our comprehensive media kit for high-resolution images, company logos, and detailed information about RENTAL.</p>
+                <a href="media-kit.zip" class="btn" download>
+                    Download Media Kit <i class="ri-download-line"></i>
+                </a>
+            </div>
+
+            <!-- Contact for Press Inquiries -->
+            <div class="press__contact">
+                <h3>Contact Us</h3>
+                <form action="submit_press_contact.php" method="post" class="press__contact__form">
+                    <div class="form__group">
+                        <label for="press-name">Name</label>
+                        <input type="text" id="press-name" name="name" placeholder="Your Name" required />
+                    </div>
+                    <div class="form__group">
+                        <label for="press-email">Email</label>
+                        <input type="email" id="press-email" name="email" placeholder="Your Email" required />
+                    </div>
+                    <div class="form__group">
+                        <label for="press-message">Message</label>
+                        <textarea id="press-message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Submit <i class="ri-send-plane-fill"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="section__container footer__container">
+            <div class="footer__col">
+                <h4>Resources</h4>
+                <ul class="footer__links">
+                    <li><a href="installation-manual.html">Installation Manual</a></li>
+                    <li><a href="release-note.html">Release Note</a></li>
+                    <li><a href="community-help.html">Community Help</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Company</h4>
+                <ul class="footer__links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="career.html">Career</a></li>
+                    <li><a href="press.html">Press</a></li>
+                    <li><a href="support.html">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Product</h4>
+                <ul class="footer__links">
+                    <li><a href="demo.html">Demo</a></li>
+                    <li><a href="security.html">Security</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="features.html">Features</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Follow Us</h4>
+                <ul class="footer__socials">
+                    <li>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="ri-twitter-fill"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bar">
+            Copyright © 2024 Web Design Mastery. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+    <script src="press.js"></script> <!-- New JS for Press Page -->
+</body>
+
+</html>
